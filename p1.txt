@@ -1,1 +1,3 @@
 hello this is my text file for git exam
+
+i am doing stashing
